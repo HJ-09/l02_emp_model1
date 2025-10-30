@@ -18,6 +18,9 @@
     <hr>
     <h2>사원 리스트</h2>
     <p><a href="./emp/list.do">사원 리스트 조회</a></p>
+    <hr>
+    <h2>사원 등록</h2>
+    <button style="font-size:15px"><a href="emp_register.jsp">⮑ 등록</a></button>
 
     <hr>
     <h2>부서 리스트(과제)</h2>
